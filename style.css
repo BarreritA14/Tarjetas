@@ -1,0 +1,150 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing:border-box;
+}
+
+body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: grey;
+
+    width: 300px;
+    border-radius: 24px;
+}
+
+.image{
+    width: 300px;
+    height: 180;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.title{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 16px;
+}
+
+.text{
+    text-align: center;
+}
+
+.show-more{
+    background-color: blue;
+    width: 100px;
+    padding: 6px 0px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.card2{
+    display: flex;
+    flex-direction: column;
+    background-color: grey;
+
+    width: 300px;
+    border-radius: 24px;
+}
+
+.image2{
+    width: 300px;
+    height: 180;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+
+.content2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.title2{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 16px; 
+}
+
+.text2{
+    text-align: center;
+}
+
+.show-more2{
+    background-color: blue;
+    width: 100px;
+    padding: 6px 0px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+
+}
+
+.card3{
+    display: flex;
+    flex-direction: column;
+    background-color: gray;
+
+    width: 300px;
+    border-radius: 24px;
+}
+
+.image3{
+    width: 300px;
+    height: 180;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+
+.content3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.title3{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 16px;
+}
+
+.text3{
+    text-align: center;
+}
+
+.show-more{
+    background-color: blueviolet;
+    width: 100px;
+    padding: 6px 0px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+
+
+
+
